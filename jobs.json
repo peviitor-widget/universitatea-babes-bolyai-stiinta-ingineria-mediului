@@ -1,1 +1,71 @@
-[]
+[
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3446510",
+    "title": "SPECIALIST ÎN MANAGEMENTUL DESEURILOR",
+    "company": "VIVANI SALUBRITATE SA",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.551Z",
+    "status": "scraped",
+    "tags": [
+      "management deșeuri",
+      "trasabilitate"
+    ],
+    "matchPercentage": 92,
+    "reason": "Specialist în managementul deșeurilor cu sub 3 ani experiență, potrivit direct cu gestionarea fluxurilor de deșeuri."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3427605",
+    "title": "TEHNICIAN ÎN PROTECTIA MEDIULUI (TEHNICIAN ECOLOG)",
+    "company": "LAJEDO SRL",
+    "location": [
+      "Ploiești",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.576Z",
+    "status": "scraped",
+    "tags": [
+      "protecția mediului",
+      "monitorizare"
+    ],
+    "matchPercentage": 88,
+    "reason": "Tehnician în protecția mediului cu sub 3 ani experiență, folosește direct monitorizarea și protecția mediului."
+  },
+  {
+    "url": "https://tadeco.ro/cariere/inginer-proiectant-statii-de-epurare-statii-de-tratare-a-apei",
+    "title": "Inginer proiectant stații de epurare/stații de tratare a apei",
+    "company": "TADECO CONSULTING S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.564Z",
+    "status": "scraped",
+    "tags": [
+      "epurarea apelor",
+      "proiectare"
+    ],
+    "matchPercentage": 85,
+    "reason": "Proiectarea stațiilor de epurare și tratare a apei corespunde direct competenței de proiectare a sistemelor de epurare."
+  },
+  {
+    "url": "https://hidroserv.ro/jobs/ssrh-curtea-de-arges-concurs-extern-1-post-inginer-serviciul-tehnic-productie-arges-10-12-2026",
+    "title": "SSRH Curtea de Arges – Concurs extern 1 post Inginer Serviciul Tehnic Productie Arges 10.12.2026",
+    "company": "HIDROSERV TOTAL SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.126Z",
+    "status": "scraped",
+    "tags": [
+      "alimentare apă",
+      "ape uzuale"
+    ],
+    "matchPercentage": 78,
+    "reason": "Inginer în serviciul tehnic al operatorului de apă și canalizare, fără cerință de senioritate."
+  }
+]
