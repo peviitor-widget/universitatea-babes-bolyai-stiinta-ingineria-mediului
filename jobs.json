@@ -10,11 +10,11 @@
     "date": "2026-11-29T20:57:48.551Z",
     "status": "scraped",
     "tags": [
-      "management deșeuri",
-      "trasabilitate"
+      "managementul deseurilor",
+      "economie circulara"
     ],
     "matchPercentage": 92,
-    "reason": "Specialist în managementul deșeurilor cu sub 3 ani experiență, potrivit direct cu gestionarea fluxurilor de deșeuri."
+    "reason": "Specialist în managementul deșeurilor, potrivire directă cu competențele de gestionare a deșeurilor și experiență sub 3 ani."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3427605",
@@ -28,11 +28,28 @@
     "date": "2026-11-29T20:57:48.576Z",
     "status": "scraped",
     "tags": [
-      "protecția mediului",
+      "protectia mediului",
       "monitorizare"
     ],
-    "matchPercentage": 88,
-    "reason": "Tehnician în protecția mediului cu sub 3 ani experiență, folosește direct monitorizarea și protecția mediului."
+    "matchPercentage": 85,
+    "reason": "Tehnician ecolog cu sarcini directe de protecția mediului și experiență sub 3 ani, potrivit nivelului."
+  },
+  {
+    "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
+    "title": "Analist Date ESG",
+    "company": "CARMISTIN AGRI S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.540Z",
+    "status": "scraped",
+    "tags": [
+      "raportare ESG",
+      "indicatori de mediu"
+    ],
+    "matchPercentage": 82,
+    "reason": "Analist date ESG cu colectare și raportare indicatori de mediu, potrivit nivelului entry/mid și competențelor de sustenabilitate."
   },
   {
     "url": "https://tadeco.ro/cariere/inginer-proiectant-statii-de-epurare-statii-de-tratare-a-apei",
@@ -45,27 +62,10 @@
     "date": "2026-11-29T20:57:48.564Z",
     "status": "scraped",
     "tags": [
-      "epurarea apelor",
+      "epurarea apei",
       "proiectare"
     ],
-    "matchPercentage": 85,
-    "reason": "Proiectarea stațiilor de epurare și tratare a apei corespunde direct competenței de proiectare a sistemelor de epurare."
-  },
-  {
-    "url": "https://hidroserv.ro/jobs/ssrh-curtea-de-arges-concurs-extern-1-post-inginer-serviciul-tehnic-productie-arges-10-12-2026",
-    "title": "SSRH Curtea de Arges – Concurs extern 1 post Inginer Serviciul Tehnic Productie Arges 10.12.2026",
-    "company": "HIDROSERV TOTAL SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.126Z",
-    "status": "scraped",
-    "tags": [
-      "alimentare apă",
-      "ape uzuale"
-    ],
-    "matchPercentage": 78,
-    "reason": "Inginer în serviciul tehnic al operatorului de apă și canalizare, fără cerință de senioritate."
+    "matchPercentage": 72,
+    "reason": "Proiectare stații de epurare/tratare a apei, folosește direct competențele de sisteme de canalizare și epurare."
   }
 ]
