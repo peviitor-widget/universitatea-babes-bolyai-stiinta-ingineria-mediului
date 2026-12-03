@@ -10,11 +10,28 @@
     "date": "2026-11-29T20:57:48.551Z",
     "status": "scraped",
     "tags": [
-      "managementul deseurilor",
-      "economie circulara"
+      "managementul deșeurilor",
+      "economia circulară"
     ],
-    "matchPercentage": 92,
-    "reason": "Specialist în managementul deșeurilor, potrivire directă cu competențele de gestionare a deșeurilor și experiență sub 3 ani."
+    "matchPercentage": 88,
+    "reason": "Specialist managementul deșeurilor, studii superioare și sub 3 ani experiență, potrivire directă."
+  },
+  {
+    "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
+    "title": "Analist Date ESG",
+    "company": "CARMISTIN AGRI S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.540Z",
+    "status": "scraped",
+    "tags": [
+      "ESG",
+      "Indicatori mediu"
+    ],
+    "matchPercentage": 85,
+    "reason": "Rolul de analist ESG implică direct raportare de sustenabilitate, indicatori de mediu și suport pentru audituri."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3427605",
@@ -28,44 +45,10 @@
     "date": "2026-11-29T20:57:48.576Z",
     "status": "scraped",
     "tags": [
-      "protectia mediului",
-      "monitorizare"
+      "protecția mediului",
+      "monitorizarea mediului"
     ],
-    "matchPercentage": 85,
-    "reason": "Tehnician ecolog cu sarcini directe de protecția mediului și experiență sub 3 ani, potrivit nivelului."
-  },
-  {
-    "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
-    "title": "Analist Date ESG",
-    "company": "CARMISTIN AGRI S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.540Z",
-    "status": "scraped",
-    "tags": [
-      "raportare ESG",
-      "indicatori de mediu"
-    ],
-    "matchPercentage": 82,
-    "reason": "Analist date ESG cu colectare și raportare indicatori de mediu, potrivit nivelului entry/mid și competențelor de sustenabilitate."
-  },
-  {
-    "url": "https://tadeco.ro/cariere/inginer-proiectant-statii-de-epurare-statii-de-tratare-a-apei",
-    "title": "Inginer proiectant stații de epurare/stații de tratare a apei",
-    "company": "TADECO CONSULTING S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.564Z",
-    "status": "scraped",
-    "tags": [
-      "epurarea apei",
-      "proiectare"
-    ],
-    "matchPercentage": 72,
-    "reason": "Proiectare stații de epurare/tratare a apei, folosește direct competențele de sisteme de canalizare și epurare."
+    "matchPercentage": 78,
+    "reason": "Tehnician ecolog cu sarcini directe de protecție a mediului, nivel entry cu experiență sub 3 ani."
   }
 ]
