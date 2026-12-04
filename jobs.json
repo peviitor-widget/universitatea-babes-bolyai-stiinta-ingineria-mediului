@@ -1,22 +1,5 @@
 [
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3446510",
-    "title": "SPECIALIST ÎN MANAGEMENTUL DESEURILOR",
-    "company": "VIVANI SALUBRITATE SA",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.551Z",
-    "status": "scraped",
-    "tags": [
-      "managementul deșeurilor",
-      "economia circulară"
-    ],
-    "matchPercentage": 88,
-    "reason": "Specialist managementul deșeurilor, studii superioare și sub 3 ani experiență, potrivire directă."
-  },
-  {
     "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
     "title": "Analist Date ESG",
     "company": "CARMISTIN AGRI S.R.L.",
@@ -24,31 +7,47 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.540Z",
+    "date": "2026-12-03T17:59:32.014Z",
     "status": "scraped",
     "tags": [
-      "ESG",
-      "Indicatori mediu"
+      "raportare ESG",
+      "date de mediu"
     ],
-    "matchPercentage": 85,
-    "reason": "Rolul de analist ESG implică direct raportare de sustenabilitate, indicatori de mediu și suport pentru audituri."
+    "matchPercentage": 88,
+    "reason": "Analistul ESG colectează și validează date de mediu și pregătește raportări de sustenabilitate."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3427605",
-    "title": "TEHNICIAN ÎN PROTECTIA MEDIULUI (TEHNICIAN ECOLOG)",
-    "company": "LAJEDO SRL",
+    "url": "https://tadeco.ro/cariere/inginer-proiectant-statii-de-epurare-statii-de-tratare-a-apei",
+    "title": "Inginer proiectant stații de epurare/stații de tratare a apei",
+    "company": "TADECO CONSULTING S.R.L.",
     "location": [
-      "Ploiești",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.576Z",
+    "date": "2026-12-03T17:59:31.921Z",
     "status": "scraped",
     "tags": [
-      "protecția mediului",
-      "monitorizarea mediului"
+      "epurare ape uzate",
+      "proiectare"
     ],
-    "matchPercentage": 78,
-    "reason": "Tehnician ecolog cu sarcini directe de protecție a mediului, nivel entry cu experiență sub 3 ani."
+    "matchPercentage": 85,
+    "reason": "Proiectarea stațiilor de epurare/tratare a apei folosește direct competențele de proiectare a sistemelor de epurare."
+  },
+  {
+    "url": "https://tadeco.ro/cariere/inginer-proiectant-sisteme-apa-canalizare",
+    "title": "Inginer proiectant sisteme apă-canalizare",
+    "company": "TADECO CONSULTING S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.921Z",
+    "status": "scraped",
+    "tags": [
+      "apă-canalizare",
+      "proiectare"
+    ],
+    "matchPercentage": 75,
+    "reason": "Proiectarea rețelelor de apă și canalizare se potrivește direct cu competența ta de proiectare a sistemelor de alimentare cu apă și canalizare, iar nivelul de absolvent este potrivit."
   }
 ]
