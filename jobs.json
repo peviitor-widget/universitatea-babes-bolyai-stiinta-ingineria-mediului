@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment",
+    "title": "Working Student for Health Safety and Environment",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:28:18.524Z",
+    "status": "scraped",
+    "tags": [
+      "evaluarea riscurilor",
+      "siguranța mediului"
+    ],
+    "matchPercentage": 62,
+    "reason": "Rol HSE de tip working student care atinge protecția mediului și evaluarea riscurilor, potrivire parțială cu nivel adecvat."
+  }
+]
