@@ -8,13 +8,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
-      "evaluarea riscurilor",
-      "siguranța mediului"
+      "siguranța mediului",
+      "riscuri de mediu"
     ],
-    "matchPercentage": 62,
-    "reason": "Rol HSE de tip working student care atinge protecția mediului și evaluarea riscurilor, potrivire parțială cu nivel adecvat."
+    "matchPercentage": 70,
+    "reason": "Working student HSE în mediu industrial, relevant pentru siguranța mediului și riscuri."
   }
 ]
