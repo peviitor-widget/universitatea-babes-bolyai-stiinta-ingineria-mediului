@@ -8,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
+    "date": "2026-12-09T20:23:17.471Z",
     "status": "scraped",
     "tags": [
       "siguranță mediu",
-      "conformitate"
+      "reducere riscuri"
     ],
     "matchPercentage": 78,
-    "reason": "Rol HSE de lucru-student folosește direct siguranța mediului și conformitatea; nivelul este potrivit pentru student."
+    "reason": "Rol de student HSE în echipă de sănătate, securitate și mediu; nivel și domeniu potrivite, dar descrierea este generală."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3447043",
@@ -26,13 +26,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:53:59Z",
+    "date": "2026-12-09T20:17:03Z",
     "status": "scraped",
     "tags": [
-      "alimentare apă",
-      "epurare ape"
+      "proiectare apă-canal",
+      "epurare ape uzate"
     ],
-    "matchPercentage": 68,
-    "reason": "Rol entry-level în construcții hidrotehnice, parțial relevant pentru proiectarea sistemelor de apă și canalizare."
+    "matchPercentage": 62,
+    "reason": "Construcțiile hidrotehnice acoperă parțial proiectarea sistemelor de apă-canal și epurare, iar nivelul de entry-level este potrivit."
   }
 ]
