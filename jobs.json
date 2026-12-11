@@ -8,31 +8,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
-      "siguranță mediu",
-      "reducere riscuri"
+      "evaluarea riscului",
+      "siguranța mediului"
     ],
-    "matchPercentage": 78,
-    "reason": "Rol de student HSE în echipă de sănătate, securitate și mediu; nivel și domeniu potrivite, dar descrierea este generală."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447043",
-    "title": "INGINER CONSTRUCTII HIDROTEHNICE",
-    "company": "VERTATEL INTERNATIONAL S.R.L.",
-    "location": [
-      "MAGURELE",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:17:03Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare apă-canal",
-      "epurare ape uzate"
-    ],
-    "matchPercentage": 62,
-    "reason": "Construcțiile hidrotehnice acoperă parțial proiectarea sistemelor de apă-canal și epurare, iar nivelul de entry-level este potrivit."
+    "matchPercentage": 65,
+    "reason": "Rol HSE care implică siguranța mediului și evaluarea riscurilor, potrivit ca nivel de student."
   }
 ]
